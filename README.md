@@ -2,6 +2,8 @@
 
 I design apps, build them, and make the launch films that show them off. Open to freelance and full-time work, remote or in Erbil, Iraq.
 
+**See all of it on my website: [ahmed-ghazi-dawood.github.io](https://ahmed-ghazi-dawood.github.io/)**
+
 ### Apps
 
 <table>
